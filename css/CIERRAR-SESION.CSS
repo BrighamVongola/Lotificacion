@@ -1,0 +1,7 @@
+* { box-sizing: border-box; }
+body { margin: 0; padding: 1rem; font-family: Arial, sans-serif; color: #17324d; }
+.panel { min-height: 320px; padding: clamp(1.5rem, 5vw, 3rem); border-radius: 14px; background: #fff; box-shadow: 0 8px 24px rgba(23, 50, 77, .1); }
+.cerrar-sesion { border-top: 6px solid #c62828; }
+.eyebrow { color: #607d8b; font-size: .8rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+h1 { margin: .75rem 0; color: #c62828; }
+p { max-width: 600px; color: #526170; line-height: 1.6; }
